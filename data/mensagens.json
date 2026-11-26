@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "usuario": "malu",
+    "texto": "oi",
+    "data": "2026-11-26T14:20:22.863Z"
+  },
+  {
+    "id": 2,
+    "usuario": "SKZ",
+    "texto": "stray kids every where all around the world",
+    "data": "2026-11-26T14:20:46.928Z"
+  },
+  {
+    "id": 3,
+    "usuario": "Lee Know",
+    "texto": "Testando o POST pelo Insomnia!",
+    "data": "2026-11-26T14:24:20.450Z"
+  }
+]
